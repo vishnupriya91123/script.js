@@ -1,0 +1,13 @@
+#heading{
+  color:plum;
+  font-family:gothic;
+}
+#button1{
+  padding:10px;
+  margin:20px;
+  border-color: palevioletred;
+  border-width: 5px;
+  border-radius: 20px;
+  border-bottom: 10px;
+  background-color:lightgoldenrodyellow;
+}
