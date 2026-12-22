@@ -21,4 +21,19 @@ function change(){
 	list.append(item);
 	input.value="";
 }
+function change(){
+  let size = 20;
+
+    function zoomIn() {
+        size += 2;
+        document.getElementById("text").style.fontSize = size + "px";
+    }
+
+    function zoomOut() {
+        size -= 2;
+        document.getElementById("text").style.fontSize = size + "px";
+    }
+}
+
+								
 									
