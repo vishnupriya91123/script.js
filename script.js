@@ -21,22 +21,23 @@ function change(){
 	list.append(item);
 	input.value="";
 }
-    let size = 1;
+    let zoom = 1;
 
     function zoomIn() {
-        zomm= + 0.2;
+        zomm += 0.2;
         document.getElementById("image 2")
 		.style.transform =
-		"scale("+zoom+")";
+		"scale(" + zoom + ")";
 
     function zoomOut() {
 		if(zoom >0.2) {
-			zoom-=0.2;
+			zoom -= 0.2;
 		}
 
         document.getElementById("image 2").style.transform=
-		  "scale("+zoom+")";
+		  "scale(" + zoom + ")";
     }
+	}	
 
     
 								
