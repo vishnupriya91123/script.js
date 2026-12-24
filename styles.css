@@ -20,3 +20,21 @@
   border-bottom: 10px;
   background-color:lightgoldenrodyellow;
 }
+#button3{
+  padding:10px;
+  margin:20px;
+  border-color: plum ;
+  border-width: 5px;
+  border-radius: 20px;
+  border-bottom: 10px;
+  background-color:lightgoldenrodyellow;
+}
+#button4{
+  padding:10px;
+  margin:20px;
+  border-color: arial ;
+  border-width: 5px;
+  border-radius: 20px;
+  border-bottom: 10px;
+  background-color:lightgoldenrodyellow;
+}
